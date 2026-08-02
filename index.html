@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>kalkurator cinta</title>
+</head>
+<body style="text-align: center;">
+<br><br>
+  <h1>❤️kalkurator cinta❤️</h1>
+  <input type="text" id= "nama1"
+  placeholder="nama pertama" >
+  
+  <h1>+</h1>
+  
+  <input type="text" id= "nama2"
+  placeholder="nama kedua">
+  <br><br><br>
+  
+  <button onclick="hitungCinta()">hitung</button>
+  
+  <h2>hasil:</h2>
+  
+  <p id="hasil">tekan tombol hitung cinta untuk hasil </p>
+  
+  <script>
+    function hitungCinta() {
+      let nama1 = document.getElementById("nama1") .value.toLowerCase();
+      
+      let nama2 = document.getElementById("nama2") .value.toLowerCase();
+    if ((nama1 == "daniel" && nama2 == "zahra") ||
+        (nama1 == "zahra" && nama2 == "daniel")){
+       document.getElementById("hasil").innerHTML=
+      "just friend wkwkwk";
+
+   }else if ((nama1 == "daniel" && nama2 == "alvin") ||
+        (nama1 == "alvin" && nama2 == "daniel")){
+       document.getElementById("hasil").innerHTML=
+      "100% jodoh";
+
+     }else {
+      let gabungan = nama1 + nama2;
+      
+      let angka = 0;
+      
+      
+      for (let i  =0; i < gabungan.length; i++) {
+      angka += gabungan.charCodeAt(i);
+      
+    }
+    
+    let persen = angka % 101;
+    
+    
+    document.getElementById("hasil").innerHTML =
+     persen +"% kecocokan";
+
+    }
+
+}    
+
+  </script>
+  
+  
+</body>
+  </html>
